@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lumasi Consultora</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/logo.png" alt="Lumasi Consultora"/>
+        </div>
+
+        <nav id="nav">
+            <a href="#hero" onclick="toggleMenu()">Inicio</a>
+            <a href="#nosotros" onclick="toggleMenu()">Nosotros</a>
+            <a href="#servicios" onclick="toggleMenu()">Servicios</a>
+            <a href="#contacto" onclick="toggleMenu()">Contacto</a>
+            <a href="https://api.whatsapp.com/send/?phone=543872263359" target="_blank" rel="noopener"
+                onclick="toggleMenu()">WhatsApp</a>
+        </nav>
+        <div class="hamburger" id="hamburger" aria-label="Menú móvil" aria-expanded="false" role="button" tabindex="0">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </header>
+
+    <section id="hero">
+        <h1>Tu aliado estratégico en soluciones contables y financieras</h1>
+        <p>Confianza, compromiso y excelencia para tu crecimiento</p>
+    </section>
+
+    <section id="nosotros" class="fade-in">
+        <h2>Sobre Lumasi</h2>
+        <p>En Lumasi Consultora, ofrecemos servicios contables y financieros con un enfoque personalizado y profesional.
+        </p>
+        <p>Nuestro compromiso es acompañarte en cada paso para que tu negocio crezca con tranquilidad y seguridad.</p>
+    </section>
+
+    <section id="servicios" class="fade-in">
+        <h2>Servicios</h2>
+        <ul>
+            <li>Asesoramiento contable integral</li>
+            <li>Gestión de impuestos y presentación de declaraciones</li>
+            <li>Consultoría financiera y planificación fiscal</li>
+            <li>Auditorías y análisis contables</li>
+            <li>Soporte en trámites administrativos y legales</li>
+            <li>Optimización de costos y estructuras financieras</li>
+        </ul>
+    </section>
+
+    <section id="contacto" class="fade-in">
+        <h2>Contacto</h2>
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Nombre completo" required minlength="3" />
+            <input type="email" name="email" placeholder="Correo electrónico" required />
+            <textarea name="message" placeholder="Mensaje" rows="5" required minlength="10"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p id="formMessage" style="margin-top:1rem;"></p>
+
+        <p id="formMessage" role="alert" style="margin-top:1rem;"></p>
+    </section>
+
+    <footer>
+        &copy; 2025 Lumasi Consultora - Todos los derechos reservados
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
